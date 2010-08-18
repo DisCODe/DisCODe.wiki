@@ -1,1 +1,42 @@
-Welcome to the FraDIA wiki!
+h2. Git install
+
+The first step to set up FraDIA source code for work with Git is to download a Git software.
+* If you are using recent Linux distribution, just ask your package manager to do this job.
+* For Windows there are some GUI based Gits out there, but this tutorial will only explain howto work with command line tools. Probably the right one is the "msysGit":http://code.google.com/p/msysgit/ (you have to download a @Git-x.x.x.x-*.exe@ file)
+* If you are brave enough to use Git under your Eclipse editor, please check this "tutorial":http://github.com/guides/using-the-egit-eclipse-plugin-with-github.
+
+h2. Git config
+
+In order introduce yourself to Git as well as to other developers just do:
+<pre><code>$ git config --global user.name "Tekkub"
+$ git config --global user.email "tekkub@gmail.com"
+</code></pre>
+
+h2. Get a GitHub account
+
+As long as GitHub is the best code hosting service in the world - we will use it.
+* Just try to login and follow instructions to get a free Open Source plan account.
+* Next you have to setup a SSH keys to authenticate against GitHub service. Simply follow these "steps":http://help.github.com/linux-key-setup/.
+
+h2. Become a developer
+
+Just visit the "mainstream" FraDIA "project":http://github.com/maciek-slon/FraDIA and press a fork button to create your own development branch. Now it is time to actually pull down a code. Follow steps  "Forking a project" and "Setting up" screenshots from "here":http://help.github.com/forking/. Just to compare:
+
+|_. SVN |_. Git |
+| @svn checkout@ | @git clone@ |
+| @svn up@ | @git pull@ |
+
+h2. Start your work!
+
+Hack, hack, hack... In the meantime you should read any Git tutorial, which will get you familiar with @commit@, @add@, @status@ commands (these are the basic one) and a lots of more (those you learn later).
+GitHub is willing to help you with a list of "tutorials":http://github.com/guides/home, "screencasts":http://github.com/guides/git-screencasts and an every day commands "list":http://github.com/guides/git-cheat-sheet.
+
+Finally open the same "page":http://help.github.com/forking/ as previously and this time read the "Pushing your changes" section. Please fell the difference:
+
+|_. SVN |_. Git |
+| @svn commit@ | @git commit -a@ (this one works locally) |
+| @svn commit@ | @git push@ (and this one actually pushes a bunch of commits to GitHub) |
+
+h2. When you wish to share your work
+
+Now, as your really big improvement is completed, please share it with the rest of community. It is as easy as 1-2-3 (which I mean a three first steps from this "page":http://github.com/guides/pull-requests). All the remaining work will be done by a main project developer after making sure, that your code is good enaught to fill the high standards of robotic software framework.
